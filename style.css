@@ -645,12 +645,25 @@ textarea.eh-input {
   height: 100%;
   transition: transform 0.5s ease-in-out;
 }
+
 .t-card {
   height: 22rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   padding: 2rem;
+}
+@media (max-width: 768px) {
+    #testimonialCarousel .t-card {
+        min-height: 450px;
+    }
+}
+
+@media (max-width: 480px) {
+    #testimonialCarousel .t-card {
+        min-height: 500px;
+        padding: 1.5rem !important;
+    }
 }
 .carousel-control-prev,
 .carousel-control-next {
