@@ -641,12 +641,16 @@ textarea.eh-input {
     padding: 0 5rem;
   }
 }
-.t-card {
-  max-width: 56rem;
-  padding: 2rem;
-}
 .carousel-item {
+  height: 100%;
   transition: transform 0.5s ease-in-out;
+}
+.t-card {
+  height: 22rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem;
 }
 .carousel-control-prev,
 .carousel-control-next {
