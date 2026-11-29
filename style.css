@@ -651,6 +651,7 @@ textarea.eh-input {
   flex-direction: column;
   justify-content: space-between;
   padding: 2rem;
+  
 }
 .carousel-control-prev,
 .carousel-control-next {
