@@ -647,22 +647,27 @@ textarea.eh-input {
 }
 
 .t-card {
-  height: 22rem;
+  height: auto;
+  min-height: 22rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   padding: 2rem;
 }
 @media (max-width: 768px) {
-    #testimonialCarousel .t-card {
-        min-height: 450px;
+    .t-card {
+      height: auto;
+      min-height: 0;
+      display: block;
     }
+    
 }
 
 @media (max-width: 480px) {
-    #testimonialCarousel .t-card {
-        min-height: 500px;
-        padding: 1.5rem !important;
+    .t-card {
+      height: auto;
+      min-height: 0;
+    display: block;
     }
 }
 .carousel-control-prev,
